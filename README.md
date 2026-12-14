@@ -242,6 +242,8 @@ O *dashboard* está organizado em quatro páginas:
 
 ![Desempenho do XGBoost](images/powerbi/pbi_4.png)
 
+
+[Link - Dashboard](https://app.powerbi.com/links/vYtdhxAiAB?ctid=cf72e2bd-7a2b-4783-bdeb-39d57b07f76f&pbi_source=linkShare)
 ---
 
 ## 📽️ Apresentação do Projeto — PowerPoint
@@ -250,7 +252,7 @@ Também foi desenvolvida uma apresentação em *PowerPoint* com o objetivo de il
 
 A apresentação reúne os principais *insights*, a comparação entre os modelos desenvolvidos e uma visão geral do *dashboard* criado no *Power BI*.
 
-[Link da apresentação final](https://1drv.ms/p/c/4c56257a4f07aeec/IQDNFrQ0cBAXSp-IoRzW7TT3AdvajE8Fvya5V8W0upWB4iE?e=7af2OD)
+[Link - Apresentação](https://1drv.ms/p/c/4c56257a4f07aeec/IQDNFrQ0cBAXSp-IoRzW7TT3AdvajE8Fvya5V8W0upWB4iE?e=7af2OD)
 ---
 
 ## 📚 Bibliotecas utilizadas
